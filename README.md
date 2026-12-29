@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-# GerenciadorDeSeminariosJava
+
 Exercicio de associação em java.
 =======
 # Gerenciador de Seminários
